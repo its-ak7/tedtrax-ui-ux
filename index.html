@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TEDTRAX – IT Services</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  
+  <header class="header">
+    <nav class="nav">
+      <div class="brand">
+        <img src="images/logo.png" class="logo" alt="TEDTRAX logo" />
+        <h2 class="brand-name">TEDTRAX</h2>
+      </div>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+
+        <!-- basic dropdown -->
+        <div class="dropdown">
+          <a href="#services">Services ▾</a>
+          <div class="submenu">
+            <a href="#cloud">Cloud</a>
+            <a href="#support">Support</a>
+            <a href="#security">Security</a>
+            <a href="#dev">Software</a>
+          </div>
+        </div>
+
+        <a href="#about">About</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+
+        <a class="cta" href="#quote">Get a Quote</a>
+      </div>
+
+      <!-- mobile menu btn -->
+      <button class="hamburger" id="hambBtn">☰</button>
+    </nav>
+  </header>
+
+  <!-- Hero section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <span class="badge">Enterprise • Startup</span>
+
+      <h1>Simple IT Solutions to Help Your Business Grow</h1>
+      <p class="lead">
+        I made this page to quickly show what our IT services are and how they can help.
+      </p>
+
+      <div class="btn-row">
+        <a href="#services" class="btn-primary">Learn More</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-img-wrapper">
+      <img src="images/logo.png" class="hero-img" alt="Hero illustration" />
+    </div>
+  </section>
+
+  <!-- About section -->
+  <section class="section" id="about">
+    <h2>Who We Are</h2>
+    <p class="small">
+      At TEDTRAX we focus on simple, reliable IT services. 
+    </p>
+
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon">I</div>
+        <h3>Innovation</h3>
+        <p class="small">Trying new ideas to solve tech issues.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">R</div>
+        <h3>Reliability</h3>
+        <p class="small">Helping clients with steady support.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">C</div>
+        <h3>Client Focus</h3>
+        <p class="small">Understanding what clients actually need.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services section -->
+  <section class="section" id="services">
+    <h2>Our Services</h2>
+
+    <div class="service-grid">
+      <div class="service">
+        <div class="service-icon">☁</div>
+        <h4>Cloud Solutions</h4>
+        <p class="small">Setup, migration and basic cloud support.</p>
+      </div>
+
+      <div class="service">
+        <div class="service-icon">🛠</div>
+        <h4>IT Support</h4>
+        <p class="small">General troubleshooting and monitoring.</p>
+      </div>
+
+      <div class="service">
+        <div class="service-icon">🔒</div>
+        <h4>Network Security</h4>
+        <p class="small">Helping businesses stay safe from risks.</p>
+      </div>
+
+      <div class="service">
+        <div class="service-icon">💻</div>
+        <h4>Custom Software</h4>
+        <p class="small">Building small tools and business systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies -->
+  <section class="section" id="cases">
+    <h2>Case Studies</h2>
+
+    <div class="case-grid">
+      <div class="case-card">
+        <img src="images/logo.png" class="case-img" alt="project" />
+        <h4>System Security Support</h4>
+        <p class="small">Helped in strengthening the system to keep it safer.</p>
+      </div>
+
+      <div class="case-card">
+        <img src="images/logo.png" class="case-img" alt="project" />
+        <h4>Moving to Cloud</h4>
+        <p class="small">Make the work smoother by shifting their setup to the cloud.</p>
+      </div>
+
+      <div class="case-card">
+        <img src="images/logo.png" class="case-img" alt="project" />
+        <h4>Task Management Tools</h4>
+        <p class="small">Built tools to make daily work faster.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <h2>Testimonials</h2>
+
+    <div class="test-grid">
+      <div class="test-card">
+        <p>"The cloud setup was smooth and really helpful."</p>
+        <p class="small">— Arjun R, CEO</p>
+      </div>
+
+      <div class="test-card">
+        <p>"Good support and fast response whenever we needed."</p>
+        <p class="small">— Jay K, Manager</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog section -->
+  <section class="section" id="blog">
+    <h2>Latest Insights</h2>
+
+    <div class="blog-grid">
+      <div class="blog-card">
+        <h4>Cybersecurity Basics</h4>
+        <p class="small">Simple tips for small teams.</p>
+      </div>
+
+      <div class="blog-card">
+        <h4>Cloud Essentials</h4>
+        <p class="small">Things to know before using cloud.</p>
+      </div>
+
+      <div class="blog-card">
+        <h4>Choosing Tools</h4>
+        <p class="small">Picking tools based on team needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-grid">
+      <form class="contact-form" id="contactForm">
+        <input id="name" type="text" placeholder="Name" required />
+        <input id="email" type="email" placeholder="Email" required />
+        <input id="phone" type="text" placeholder="Phone" />
+        <textarea id="message" rows="5" placeholder="Message" required></textarea>
+
+        <button class="btn-primary" type="submit">Send Message</button>
+        <p class="small" id="formMsg"></p>
+      </form>
+
+      <div class="contact-info">
+        <h3>Contact Info</h3>
+
+        <p class="small">
+            Kakkanad, Infopark Park Centre<br>
+            +91 9123924418<br>
+            company@tedtrax.com
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="small">Designed by Ajay Krishnan — UI/UX Task</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
